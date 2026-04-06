@@ -1,0 +1,4 @@
+mcp-my-tg
+*.exe
+.env
+.session
